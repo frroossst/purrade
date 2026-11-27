@@ -1,0 +1,22 @@
+[package]
+name = "purrade"
+version = "0.1.0"
+edition = "2024"
+description = "Type `car`, get a cat at random."
+license = "GPL-3.0-or-later"
+keywords = ["cat", "ascii", "ascii-art", "cli", "fun"]
+categories = ["command-line-utilities"]
+readme = "README.md"
+
+[[bin]]
+name = "purrade"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+strip = true
+lto = true
+codegen-units = 1
+panic = "abort"

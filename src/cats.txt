@@ -1,0 +1,654 @@
+VROOM Sitting Steve
+    /\_/\
+   ( o.o )
+    > ^ <
+   /     \
+  (_______)
+
+VROOM Cardboard Carl
+       /\_/\
+      ( o.o )
+   ___/ >^< \___
+  |    CARDBOARD |
+  |______________|
+
+VROOM Sleeping Sam
+         _______
+   /\_/\/       \_
+  ( -.-          )~
+   `-__________-'  zzz
+
+VROOM Loafing Linda
+    /\_/\
+   ( -.- )
+  (       )
+   `-----'
+
+VROOM Stretching Stella
+                ~
+   /\_/\    ____/
+  ( -.- )__/    \
+  /_/_/     |_| |_|
+
+VROOM Pouncing Pete
+           /\_/\
+  ~_______( O.O )
+    \___    _/ >
+    //  \\  \\
+
+VROOM Yawning Yuri
+    /\_/\
+   ( -O- )
+    > ^ <
+   (     )
+
+VROOM Walking Wendy
+            /\_/\
+      ____ ( o.o )
+   ~(     \_  ^/
+     \_______/
+      /\    /\
+
+VROOM Running Rita
+             /\_/\
+  ~~_______ ( >.< )
+    \____   ___/
+   _/  /    \  \_
+
+VROOM Jumping Jack
+    /\_/\
+  \( ^o^ )/
+    |   |
+    /   \
+   '     '
+  - - - - -
+
+VROOM Peeking Penny
+  |
+  |/\_
+  |o.o)
+  | ^ |
+  |  _/
+  |
+
+VROOM Hissing Harry
+          ____
+  /\_/\  /    \
+ ( >w< )/      \~
+  |_|      |_|
+  "HISSSS!"
+
+VROOM Grooming Greg
+    /\_/\
+   ( -.-)
+    >^<o  *lick*
+   (    )
+
+VROOM Waving Walter
+    /\_/\    _
+   ( ^.^ )  //
+    > ^ < //  hi!
+   (     )
+
+VROOM Belly-up Bella
+    \|   |/
+  (  ---  )~~
+  ( (o.o) )
+     \/\/
+
+VROOM Tail-chasing Tom
+     .--.
+   /\_/\ \
+  ( @.@ ) |
+   \   /  |
+    `-->--'
+
+VROOM Kneading Kara
+    /\_/\
+   ( -w- )
+    v   v  knead knead
+   ~~~~~~~  knead
+
+VROOM Creeping Craig
+          /\_/\
+     ___ ( o.o )
+    ~\__________>
+      ''     ''   sneak...
+
+VROOM Begging Benny
+    /\_/\
+   ( ;w; )
+     uu
+    (  )
+
+VROOM Head-tilt Henry
+       _/\
+    /\/   )
+   ( o. o )  ?
+    > ^ <
+
+VROOM Yarn Yvonne
+    /\_/\
+   ( o.o )   ___
+    > ^ <   (@@@)~~~~
+   (  |  )=/
+
+VROOM Fishing Fiona
+    /\_/\  ______
+   ( o.o )/      |
+    > ^ <        |
+   (     )       J   ><>
+  ~~~~~~~~~~~~~~~~~~~~~~~
+
+VROOM Milk Milo
+    /\_/\
+   ( -.- )
+    > ^ <
+   \_~~~_/
+   (MILK)
+
+VROOM Mousing Mike
+    /\_/\
+   ( o.o )    <:3 )~
+    > ^ <
+   (     )
+
+VROOM Butterfly Bruno
+    /\_/\
+   ( O.O )   }i{
+    > ^ <   ~
+   (     )
+
+VROOM Bird Brian
+           ,_
+    /\_/\  >')  tweet
+   ( o.o ) (\
+    > ^ <  /
+
+VROOM Scratching Scarlett
+      ||#|
+    /\||#|
+   ( >.<)#|
+    \\||#|
+    ==||==
+
+VROOM Rolling Rosie
+     ___
+   /\_/\ \
+  ( o.o ) )  ~> ~>
+   \___/_/
+
+VROOM Shelf Shelly
+    /\_/\    ___
+   ( o.o )  |   |
+    > ^ < __|___|___
+  ==================
+   (vase is doomed)
+
+VROOM Fishbowl Finn
+     /\_/\
+    ( o.o )
+   .-------.
+  (   ><>   )
+   '-------'
+
+VROOM Bag Barry
+     /\_/\
+   _( o.o )_
+  |  PAPER  |
+  |   BAG   |
+   \_______/
+
+VROOM Laptop Larry
+  .-------.
+  |       |   /\_/\
+  | asdfg |  ( -.- )
+  |_______|__(_____)
+  /_____________\
+
+VROOM Window Winnie
+   _____________
+  |  ~   |   *  |
+  |    /\_/\    |
+  |___( o.o )___|
+      (_____)
+
+VROOM Bread Brenda
+   .---------.
+  (  /\_/\    )
+   | ( o.o ) |
+   |  > ^ <  |
+   '---------'
+
+VROOM Jar Jasper
+   _______
+  [_______]
+  | /\_/\ |
+  | (o.o) |
+  |_______|
+
+VROOM Mug Marty
+    /\_/\
+   ( o.o )
+  |=======|_
+  |       | )
+  |_______|/
+
+VROOM Sock Seth
+    /\_/\
+   ( o.o )
+   |     |
+   |     |
+   |__   \_
+      \____)
+
+VROOM Present Percy
+      /\_/\
+     ( o.o )
+   ____\/____
+  |    ||    |
+  |====||====|
+  |____||____|
+
+VROOM Tree-top Trevor
+       /\_/\
+      ( o.o )
+     _(_____)_
+    ( leaves  )
+   (___________)
+        ||
+
+VROOM Fence-sitting Fred
+     /\_/\
+    ( o.o )
+     (   )~
+  |-|-|-|-|-|
+  | | | | | |
+
+VROOM Hanging Hannah
+  ====[_]==[_]====
+       \/\_/\/
+       ( O.O )
+        (   )
+        /   \~
+
+VROOM Climbing Clyde
+  |    |
+  |  /\_/\
+  | ( o.o )
+  |  \   /|
+  |   ||  |
+
+VROOM Falling Felix
+    \   /
+   /\_/\
+  ( O.O )  aaah!
+  /|   |\
+    ' '
+
+VROOM Parachuting Paul
+   .-~~~~~~-.
+  /__________\
+   \        /
+    \/\_/\ /
+    ( ^.^ )
+     > ^ <
+
+VROOM Swimming Sally
+       /\_/\
+  ~~~( -.- )~~~~
+  ~~~~~~~~~~~~~~
+
+VROOM Surfing Sid
+      /\_/\
+     ( ^.^ )
+    _/ > < \_
+   <=========>
+  ~~~~~~~~~~~~~~
+
+VROOM Skateboarding Skip
+    /\_/\
+   ( o.o )
+   /> ^ <\
+  =========
+   O     O
+
+VROOM Rocket Ricky
+      /\
+     /  \
+   |/\_/\|
+   ( o.o )
+   |     |
+  /|_____|\
+    ^^^^^
+
+VROOM Astronaut Andy
+    .-----.
+   / /\_/\ \
+  | ( o.o ) |
+   \ > ^ < /
+    '-----'
+     /   \
+
+VROOM Moon-gazing Molly
+         ,-.
+        ( (    *
+         `-'
+  *   /\_/\
+     (     )
+     (     )~
+
+VROOM Stargazing Stan
+  *   .   *   .
+    .   *   .   *
+
+      /\_/\
+     ( o.o )  wow
+      > ^ <
+
+VROOM Sunbathing Sunny
+     \  |  /
+    -- (O) --
+     /  |  \
+   _/\_/\_________
+  (__-.-__________)~
+
+VROOM Hat Hank
+     _____
+    |     |
+   _|_____|_
+    ( o.o )
+     > ^ <
+
+VROOM King Kevin
+   .^.^.^.
+   |_____|
+   ( o.o )
+    > ^ <
+
+VROOM Cool Cooper
+     /\_/\
+   (|=|-|=|)
+     > ^ <   yeah.
+
+VROOM Bowtie Boris
+    /\_/\
+   ( o.o )
+    |><|
+   (    )
+
+VROOM Pirate Pablo
+   _______
+  /  x x  \
+  ( O.# )   arrr
+   > ^ <
+
+VROOM Ninja Nina
+    /\_/\
+   (=o=o=)~~
+    (   )
+   //   \\  *shing*
+
+VROOM Wizard Wally
+      /\
+     /* \
+    /____\
+   ( o.o )
+    > ^ < *
+   /|   |\/
+
+VROOM Chef Charlie
+     ____
+    (____)
+     |  |
+   ( o.o )
+    > ^ <
+   [ CHEF ]
+
+VROOM Doctor Dora
+    /\_/\
+   ( o.o )
+    > ^ <-O
+   [  +  ]
+
+VROOM Detective Dennis
+     ____
+   _|____|_
+    ( o.o )
+     > ^ < -(O)
+
+VROOM Vampire Vlad
+     /\_/\
+    ( o.o )
+     >v v<
+    /|___|\
+   /_______\
+
+VROOM Ghost Gertie
+   .-'''-.
+  / /\_/\ \
+  | (o.o) |
+  |  '-'  |
+  /\/\/\/\/
+
+VROOM Reading Rachel
+     /\_/\
+    ( o.o )
+  ___\ /___
+  \    |   /
+   \___|__/
+
+VROOM Typing Tyler
+    /\_/\
+   ( o.o )
+   /'   '\
+  [qwerty]  tap tap
+
+VROOM Gaming Gary
+    /\_/\
+   ( o.o )
+  _[+  oo]_
+
+VROOM Singing Simon
+    /\_/\  ~ la la ~
+   ( ^O^ )
+    > ^ <
+   (     )
+
+VROOM Guitar Gus
+    /\_/\
+   ( ^.^ )
+    >===O-|=
+   (     )
+
+VROOM Drumming Dave
+    /\_/\
+   ( >.< )
+   \/   \/
+   [=]  [=]
+
+VROOM Dancing Daisy
+    /\_/\
+   ( ^o^ )/
+  \(    )
+    /  \
+
+VROOM Ballerina Betty
+    /\_/\
+   ( ^.^ )
+   <=====>
+      |
+     / \
+
+VROOM Boxing Bob
+     /\_/\
+   @( >.< )@
+     (   )
+     /   \
+
+VROOM Lifting Liam
+  O=============O
+       /\_/\
+      ( >.< )
+       (   )
+
+VROOM Yoga Yasmin
+    /\_/\
+   ( -.- )
+    \ | /
+     \|/
+      |
+     /
+
+VROOM Meditating Mabel
+     /\_/\
+    ( -.- )  ommm
+  o-(     )-o
+   (_______)
+
+VROOM Praying Priya
+    /\_/\
+   ( -.- )
+     /|\
+    (_|_)
+
+VROOM Selfie Selena
+    /\_/\    ___
+   ( ^.~ )_ |[o]|
+    > ^ <   |___|
+
+VROOM Tiny Timmy
+  =^.^=
+
+VROOM Chonky Chuck
+       /\_/\
+     (  o.o  )
+   (           )
+  (             )
+   (___________)
+
+VROOM Longcat Lenny
+    /\_/\
+   ( o.o )
+    |   |
+    |   |
+    |   |
+    |___|~
+
+VROOM Flat Frank
+   _/\_/\_________
+  (__o.o__________)~
+
+VROOM Upside-down Ursula
+   (     )
+    < v >
+   ( o.o )
+    \/ \/
+
+VROOM Reaching Reggie
+     \ /
+    /\_/\
+   ( o.o )
+     | |
+     |_|
+
+VROOM Rainy Ruby
+   _.-~~~-._
+  '----|----'
+    /\_/\
+   ( o.o )
+    > ^ < J
+  '  '  '  '
+
+VROOM Snowy Sofia
+  *   *    *
+    /\_/\    *
+   ( o.o )  *
+    > ^ <
+  *___*___*___*
+
+VROOM Birthday Bart
+    /\_/\    i i i
+   ( ^.^ )  |~~~~~|
+    > ^ <   |_____|
+
+VROOM Pumpkin Patty
+     /\_/\
+    ( ^.^ )
+   .-"-"-"-.
+   | ^   ^ |
+   '-.___.-'
+
+VROOM Santa Saul
+        ___o
+      _/   |
+     [_____]
+     ( o.o )
+      > ^ <
+
+VROOM Cuddling Cleo
+   /\_/\ /\_/\
+  ( ^.^ | ^.^ )
+   > ^ <   > ^ <
+  (     )(     )
+       <3
+
+VROOM Scaredy Scott
+   \|/ \|/
+    /\_/\
+   ( O_O )!!
+    /| |\
+
+VROOM Angry Angus
+    /\_/\  #
+   ( >:( )
+    > ^ <
+
+VROOM Loving Lucy
+     <3  <3
+    /\_/\  <3
+   ( ^.^ )
+    > ^ <
+
+VROOM Surprised Suzy
+    /\_/\
+   ( O.O )
+    > o <
+
+VROOM Winking Winston
+    /\_/\
+   ( ^.- )
+    > ^ <   ;)
+
+VROOM Crying Crystal
+    /\_/\
+   ( T.T )
+    > ^ <
+
+VROOM Laughing Lola
+    /\_/\
+   ( ^v^ )  hahaha
+    > ^ <
+
+VROOM Thinking Theo
+         o O ( fish? )
+    /\_/\
+   ( o.o )
+    >?^<
+
+VROOM Sneezing Stu
+    /\_/\
+   ( >o< )  ACHOO!
+    > ^ <  * *
+
+VROOM Meowing Morris
+    /\_/\
+   ( o.o )  MEOW!
+    > O <
+
+VROOM Bowing Brooke
+            ___
+    /\_/\__/   \~
+   ( ^.^ )      |
+    \ /   |_| |_|
+      *bows*  thank you, thank you!
